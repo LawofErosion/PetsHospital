@@ -1,0 +1,1 @@
+import{Et as e,st as t}from"./index-BGc3Ksuw.js";import{t as n}from"./_plugin-vue_export-helper-aqkh7EqL.js";var r={};function i(n,r){return e(),t(`div`,null,`404 页面未找到!`)}var a=n(r,[[`render`,i]]);export{a as default};

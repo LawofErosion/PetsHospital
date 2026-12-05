@@ -1,0 +1,31 @@
+.home-page {
+  overflow: hidden;
+  font-size:16px;
+}
+/* 通用标题 */
+.biaoti {
+    width: 100%;
+    background:none;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 300;
+    border-bottom: 1px solid #888;
+    height: 12px;
+    max-width: 300px;
+    margin: 10px auto 20px;
+}
+.biaoti .subtitle {
+  font-size: 50px;
+  line-height: 56px;
+  color: #fff;
+  font-family: impact !important;
+  display:none;
+}
+.biaoti .title {
+    background: #eef1f8;
+    padding: 0 20px;
+    display:inline;
+    color:#000;
+    font-size: 20px;
+    white-space: nowrap;
+}

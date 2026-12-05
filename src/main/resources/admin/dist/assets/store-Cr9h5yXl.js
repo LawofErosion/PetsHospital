@@ -1,0 +1,1 @@
+import{b as e,bt as t}from"./index-Ch37CWis.js";import{t as n}from"./avatar-BtVMaCuc.js";const r=e(`userinfo`,()=>{let e=t({avatar:n,username:`游客`});function r(t){e.value=t}return{userInfo:e,setUserInfo:r}});e(`menusVersion`,()=>{let e=t(0);function n(){e.value+=1}return{version:e,update:n}});export{r as t};

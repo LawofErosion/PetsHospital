@@ -1,0 +1,1 @@
+import{Et as e,it as t,st as n,tn as r,ut as i}from"./index-BGc3Ksuw.js";var a={class:`bt2`},o={class:`title`},s={__name:`CenterTitle`,props:[`title`],setup(s){return(c,l)=>(e(),n(`div`,a,[t(`div`,o,[i(r(s.title),1),l[0]||=t(`i`,null,null,-1)])]))}};export{s as t};

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.ChongwuyaopinDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.ChongwuyaopinEntity" id="chongwuyaopinMap">
+        <result property="yaopinbianhao" column="yaopinbianhao"/>
+        <result property="yaopinmingcheng" column="yaopinmingcheng"/>
+        <result property="yaopinfenlei" column="yaopinfenlei"/>
+        <result property="yaopintupian" column="yaopintupian"/>
+        <result property="yaopinguige" column="yaopinguige"/>
+        <result property="shengchanchangjia" column="shengchanchangjia"/>
+        <result property="yongyaofangshi" column="yongyaofangshi"/>
+        <result property="yaopinxiangqing" column="yaopinxiangqing"/>
+        <result property="onelimittimes" column="onelimittimes"/>
+        <result property="alllimittimes" column="alllimittimes"/>
+        <result property="price" column="price"/>
+        <result property="clicktime" column="clicktime"/>
+        <result property="discussnum" column="discussnum"/>
+        <result property="onshelves" column="onshelves"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.ChongwuyaopinVO" >
+		SELECT * FROM chongwuyaopin  chongwuyaopin         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.ChongwuyaopinVO" >
+		SELECT  chongwuyaopin.* FROM chongwuyaopin  chongwuyaopin 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.ChongwuyaopinView" >
+
+		SELECT  chongwuyaopin.* FROM chongwuyaopin  chongwuyaopin 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.ChongwuyaopinView" >
+		SELECT * FROM chongwuyaopin  chongwuyaopin <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
